@@ -6,7 +6,7 @@ This is a web scraper that finds the lowest listing price for a 5-night stay for
 
 - Node.js
 - TypeScript
-- Puppeteer
+- Playwright
 
 ## Installation
 
@@ -27,8 +27,8 @@ The scraper will output the lowest price found from Booking.com and Agoda.com fo
 ## Notes
 
 - The scraper uses Booking.com to determine the highest-rated 5-star hotel.
-- Prices are compared from Booking.com and Agoda.com.
-- Dates used: March 1-6, 2026 (5 nights).
+- Prices are retrieved from Booking.com.
+- Dates used: Dynamic (check-in tomorrow, check-out 5 nights later).
 - Currency: INR.
 - For infant: age 1 year.
 - Disable any ad blockers before running, as they may interfere with scraping.
